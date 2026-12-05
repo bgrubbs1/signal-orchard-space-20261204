@@ -1,0 +1,16 @@
+{
+  "mode": "synthetic",
+  "_note": "SYNTHETIC DEMO DATA. Price and slot values are invented for demonstration and are not real market or chain data.",
+  "observed_at": 1765000000,
+  "coingecko": {
+    "solana": {
+      "usd": 100.0,
+      "last_updated_at": 1764999950
+    }
+  },
+  "solana": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": 123456789
+  }
+}

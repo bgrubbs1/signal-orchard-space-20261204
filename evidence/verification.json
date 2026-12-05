@@ -1,0 +1,189 @@
+{
+  "checked_at_utc": "2026-12-05T00:28:16Z",
+  "isolated_runner_status": "completed",
+  "cleanup": true,
+  "unit_tests": 59,
+  "unit_failures": 0,
+  "unit_errors": 0,
+  "independent": {
+    "nonce": "fcec2eb8412448fcbfcbcb1a263db108",
+    "checked_at": 1796430496,
+    "executed_cases": 28,
+    "passed": 28,
+    "implementation_sha256": "dec1d5333897ddb82c60fc8fb82c1c52b8a70313f3acd9cb1ca155fea390dcab",
+    "results": [
+      {
+        "case": "consistent_fresh",
+        "expected": "within_policy",
+        "actual": "within_policy",
+        "pass": true
+      },
+      {
+        "case": "usdc_denominator",
+        "expected": "within_policy",
+        "actual": "within_policy",
+        "pass": true
+      },
+      {
+        "case": "stale_sol",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "stale_usdc",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "future_price",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "quote_replay",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "future_quote",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "old_mint_observation",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "decimals_mismatch",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "wrong_mint_owner",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "missing_mint",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "wrong_rpc_id",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "wrong_pair",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "wrong_input_amount",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "amount_bool",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "unicode_amount",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "oversized_amount",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "price_bool",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "price_nan",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "zero_usdc",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "large_market_gap",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "optimistic_quote",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "threshold_too_low",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "threshold_exceeds_output",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "excess_slippage",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "provider_error",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "observation_time_cannot_refresh_quote",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      },
+      {
+        "case": "declared_request_pair_mismatch",
+        "expected": "blocked",
+        "actual": "blocked",
+        "pass": true
+      }
+    ]
+  },
+  "live_report": "live-report.json",
+  "live_capture": "live-capture.json",
+  "live_checked_at_utc": "2026-12-05T00:28:00Z",
+  "outcome": "verified prototype; not submitted or awarded"
+}

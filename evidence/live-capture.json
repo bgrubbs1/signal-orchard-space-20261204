@@ -1,0 +1,142 @@
+{
+  "mode": "captured",
+  "observed_at": 1796430480,
+  "request": {
+    "input_mint": "So11111111111111111111111111111111111111112",
+    "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "input_amount": "1000000000",
+    "slippage_bps": 50
+  },
+  "coingecko": {
+    "received_at": 1796430478,
+    "response": {
+      "solana": {
+        "usd": 57.03,
+        "last_updated_at": 1796430460
+      },
+      "usd-coin": {
+        "usd": 0.999511,
+        "last_updated_at": 1796430460
+      }
+    },
+    "request_meta": {
+      "method": "GET",
+      "url": "https://api.coingecko.com/api/v3/simple/price?ids=solana,usd-coin&vs_currencies=usd&include_last_updated_at=true"
+    }
+  },
+  "solana": {
+    "received_at": 1796430478,
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "context": {
+          "apiVersion": "4.4.2",
+          "slot": 477575034
+        },
+        "value": [
+          {
+            "data": {
+              "parsed": {
+                "info": {
+                  "decimals": 9,
+                  "freezeAuthority": null,
+                  "isInitialized": true,
+                  "mintAuthority": null,
+                  "supply": "0"
+                },
+                "type": "mint"
+              },
+              "program": "spl-token",
+              "space": 82
+            },
+            "executable": false,
+            "lamports": 1938760260401,
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "rentEpoch": 18446744073709551615,
+            "space": 82
+          },
+          {
+            "data": {
+              "parsed": {
+                "info": {
+                  "decimals": 6,
+                  "freezeAuthority": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
+                  "isInitialized": true,
+                  "mintAuthority": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+                  "supply": "8236598216612496"
+                },
+                "type": "mint"
+              },
+              "program": "spl-token",
+              "space": 82
+            },
+            "executable": false,
+            "lamports": 563953567918,
+            "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "rentEpoch": 18446744073709551615,
+            "space": 82
+          }
+        ]
+      },
+      "id": 1
+    },
+    "request_meta": {
+      "method": "POST",
+      "url": "https://api.mainnet-beta.solana.com",
+      "json_body": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "getMultipleAccounts",
+        "params": [
+          [
+            "So11111111111111111111111111111111111111112",
+            "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+          ],
+          {
+            "encoding": "jsonParsed",
+            "commitment": "finalized"
+          }
+        ]
+      }
+    }
+  },
+  "quote": {
+    "received_at": 1796430480,
+    "response": {
+      "id": "aa1876c9-f880-479a-ac6e-616ad6dec25a",
+      "success": true,
+      "version": "V1",
+      "data": {
+        "swapType": "BaseIn",
+        "inputMint": "So11111111111111111111111111111111111111112",
+        "inputAmount": "1000000000",
+        "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "outputAmount": "56880231",
+        "otherAmountThreshold": "56595829",
+        "slippageBps": 50,
+        "priceImpactPct": 0.02,
+        "referrerAmount": "0",
+        "actualInputAmount": "1000000000",
+        "routePlan": [
+          {
+            "poolId": "CYbD9RaToYMtWKA7QZyoLahnHdWq553Vm62Lh6qWtuxq",
+            "inputMint": "So11111111111111111111111111111111111111112",
+            "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "feeMint": "So11111111111111111111111111111111111111112",
+            "feeRate": 2,
+            "feeAmount": "200000",
+            "remainingAccounts": [
+              "4PnzkAcSxqeDET1TvJdrcWNTKxHQjArHRHkzriEa6eSS",
+              "52NphnGniZFxwURbmRCF3W6sWnYrVxEAYYAVZqQRxdVo"
+            ],
+            "lastPoolPriceX64": "4399647127433251874"
+          }
+        ]
+      }
+    },
+    "request_meta": {
+      "method": "GET",
+      "url": "https://transaction-v1.raydium.io/compute/swap-base-in?inputMint=So11111111111111111111111111111111111111112&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=1000000000&slippageBps=50&txVersion=V0"
+    }
+  }
+}

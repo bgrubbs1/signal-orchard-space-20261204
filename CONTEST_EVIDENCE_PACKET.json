@@ -1,0 +1,269 @@
+{
+  "schema_version": 2,
+  "stage": "review",
+  "contest": {
+    "id": "long-tail-ai-agents-with-coingecko-data",
+    "organizer": "CoinGecko / Superteam",
+    "status": "active",
+    "rules_url": "https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data/",
+    "rules_checked_at": "2026-12-05T00:34:55.115949+00:00",
+    "entries_close": "2026-12-15T23:59:59Z",
+    "result_due": "2026-12-22",
+    "cash_prizes_usdc": [
+      3000,
+      2000,
+      1250
+    ]
+  },
+  "candidate_ref": "sha256:dec1d5333897ddb82c60fc8fb82c1c52b8a70313f3acd9cb1ca155fea390dcab",
+  "entry_snapshot_ref": "",
+  "rubric": [
+    {
+      "name": "Usefulness",
+      "weight": null,
+      "evidence_refs": [
+        "STRATEGY.md",
+        "evidence/verification.json"
+      ]
+    },
+    {
+      "name": "Coingecko data at work",
+      "weight": null,
+      "evidence_refs": [
+        "STRATEGY.md",
+        "evidence/verification.json"
+      ]
+    },
+    {
+      "name": "Execution",
+      "weight": null,
+      "evidence_refs": [
+        "STRATEGY.md",
+        "evidence/verification.json"
+      ]
+    },
+    {
+      "name": "Solana integration",
+      "weight": null,
+      "evidence_refs": [
+        "STRATEGY.md",
+        "evidence/verification.json"
+      ]
+    },
+    {
+      "name": "Design and demo",
+      "weight": null,
+      "evidence_refs": [
+        "STRATEGY.md",
+        "evidence/verification.json"
+      ]
+    },
+    {
+      "name": "Reliable grounded agent behavior",
+      "weight": null,
+      "evidence_refs": [
+        "STRATEGY.md",
+        "evidence/verification.json"
+      ]
+    }
+  ],
+  "checks": {
+    "rules_eligibility": {
+      "status": "unknown",
+      "evidence_ref": "STRATEGY.md",
+      "note": "Prototype evidence exists; final entry-level qualification remains incomplete."
+    },
+    "sponsor_integration": {
+      "status": "pass",
+      "evidence_ref": "evidence/live-report.json",
+      "checked_at": "2026-12-05T00:34:55.115949+00:00",
+      "observed_at": "2026-12-05T00:34:55.115949+00:00",
+      "artifact_version": "sha256:dec1d5333897ddb82c60fc8fb82c1c52b8a70313f3acd9cb1ca155fea390dcab",
+      "evidence_state": "live_executed",
+      "method": "Recorded deterministic execution; not an impact study.",
+      "observed_result": "All three providers returned valid responses; current policy passed at the recorded time.",
+      "isolation_ref": "evidence/verification.json: isolated_runner_status completed, cleanup true; runner has no host mounts/network/credentials/GPU."
+    },
+    "working_demo": {
+      "status": "pass",
+      "evidence_ref": "evidence/ui-verification.json",
+      "checked_at": "2026-12-05T00:34:55.115949+00:00",
+      "observed_at": "2026-12-05T00:34:55.115949+00:00",
+      "artifact_version": "sha256:dec1d5333897ddb82c60fc8fb82c1c52b8a70313f3acd9cb1ca155fea390dcab",
+      "evidence_state": "live_executed",
+      "method": "Recorded deterministic execution; not an impact study.",
+      "observed_result": "Nine local browser checks passed, with real report and explicitly synthetic fault.",
+      "isolation_ref": "evidence/verification.json: isolated_runner_status completed, cleanup true; runner has no host mounts/network/credentials/GPU."
+    },
+    "judge_access": {
+      "status": "unknown",
+      "evidence_ref": "STRATEGY.md",
+      "note": "Prototype evidence exists; final entry-level qualification remains incomplete."
+    },
+    "submission_copy_consistency": {
+      "status": "unknown",
+      "evidence_ref": "STRATEGY.md",
+      "note": "Prototype evidence exists; final entry-level qualification remains incomplete."
+    },
+    "reproducibility": {
+      "status": "pass",
+      "evidence_ref": "evidence/verification.json",
+      "checked_at": "2026-12-05T00:34:55.115949+00:00",
+      "observed_at": "2026-12-05T00:28:16Z",
+      "artifact_version": "sha256:dec1d5333897ddb82c60fc8fb82c1c52b8a70313f3acd9cb1ca155fea390dcab",
+      "evidence_state": "offline_executed",
+      "method": "Recorded deterministic execution; not an impact study.",
+      "observed_result": "59 unit tests plus 28 independent cases passed in isolated Python3.12 Docker.",
+      "isolation_ref": "evidence/verification.json: isolated_runner_status completed, cleanup true; runner has no host mounts/network/credentials/GPU."
+    },
+    "license_privacy": {
+      "status": "unknown",
+      "evidence_ref": "STRATEGY.md",
+      "note": "Prototype evidence exists; final entry-level qualification remains incomplete."
+    },
+    "failure_cases": {
+      "status": "pass",
+      "evidence_ref": "evidence/verification.json",
+      "checked_at": "2026-12-05T00:34:55.115949+00:00",
+      "observed_at": "2026-12-05T00:28:16Z",
+      "artifact_version": "sha256:dec1d5333897ddb82c60fc8fb82c1c52b8a70313f3acd9cb1ca155fea390dcab",
+      "evidence_state": "offline_executed",
+      "method": "Recorded deterministic execution; not an impact study.",
+      "observed_result": "26 tampered/stale/failed-provider fixtures blocked.",
+      "isolation_ref": "evidence/verification.json: isolated_runner_status completed, cleanup true; runner has no host mounts/network/credentials/GPU."
+    },
+    "differentiation": {
+      "status": "unknown",
+      "evidence_ref": "STRATEGY.md",
+      "note": "Prototype evidence exists; final entry-level qualification remains incomplete."
+    },
+    "audience_value": {
+      "status": "unknown",
+      "evidence_ref": "STRATEGY.md",
+      "note": "Prototype evidence exists; final entry-level qualification remains incomplete."
+    }
+  },
+  "reviews": [],
+  "non_model_validation_ref": "evidence/verification.json",
+  "negative_control_or_counterexample": "26 independently constructed tampered/stale/failed-provider cases blocked; two consistent cases accepted.",
+  "budget_and_stop_rule": "One fixed quote; exactly three public read-only requests, no retries, no spending, transactions, accounts or submission without their gates.",
+  "tools": [],
+  "competition_kind": "judged",
+  "entry_stage": "prototype",
+  "strategy": {
+    "thesis": {
+      "target_user": "Agent developer reviewing a Solana swap proposal",
+      "problem": "Successful quote responses do not establish identity, scaling or freshness.",
+      "current_alternative": "Manual inspection of CoinGecko, Solana and quote-provider responses.",
+      "advantage": "Hypothesis: repeatable checks reduce overlooked failures; not measured."
+    },
+    "comparisons": [
+      {
+        "name": "Official Long Tail 24/7 market-agent recipe",
+        "source_ref": "https://faint-thicket-5vqq.here.now/recipes/market-agent/",
+        "difference": "QuoteFence is independently implemented around a bounded quote-review policy. Detailed comparative capability remains unverified.",
+        "kind": "alternative"
+      }
+    ],
+    "prior_winner_limits": "No prior-winner comparison available.",
+    "rubric_plan": [
+      {
+        "criterion": "Usefulness",
+        "claim": "Correctness evidence only; usefulness unmeasured.",
+        "proof_ref": "STRATEGY.md",
+        "acceptance_test": "59 unit tests, 28 separate cases, nine UI checks, recorded live run; account and user-impact gates separate.",
+        "owner": "Coordinator",
+        "proof_state": "observed"
+      },
+      {
+        "criterion": "Coingecko data at work",
+        "claim": "See bounded prototype evidence and limitations in STRATEGY.md.",
+        "proof_ref": "STRATEGY.md",
+        "acceptance_test": "59 unit tests, 28 separate cases, nine UI checks, recorded live run; account and user-impact gates separate.",
+        "owner": "Coordinator",
+        "proof_state": "observed"
+      },
+      {
+        "criterion": "Execution",
+        "claim": "See bounded prototype evidence and limitations in STRATEGY.md.",
+        "proof_ref": "STRATEGY.md",
+        "acceptance_test": "59 unit tests, 28 separate cases, nine UI checks, recorded live run; account and user-impact gates separate.",
+        "owner": "Coordinator",
+        "proof_state": "observed"
+      },
+      {
+        "criterion": "Solana integration",
+        "claim": "See bounded prototype evidence and limitations in STRATEGY.md.",
+        "proof_ref": "STRATEGY.md",
+        "acceptance_test": "59 unit tests, 28 separate cases, nine UI checks, recorded live run; account and user-impact gates separate.",
+        "owner": "Coordinator",
+        "proof_state": "observed"
+      },
+      {
+        "criterion": "Design and demo",
+        "claim": "See bounded prototype evidence and limitations in STRATEGY.md.",
+        "proof_ref": "STRATEGY.md",
+        "acceptance_test": "59 unit tests, 28 separate cases, nine UI checks, recorded live run; account and user-impact gates separate.",
+        "owner": "Coordinator",
+        "proof_state": "observed"
+      },
+      {
+        "criterion": "Reliable grounded agent behavior",
+        "claim": "See bounded prototype evidence and limitations in STRATEGY.md.",
+        "proof_ref": "STRATEGY.md",
+        "acceptance_test": "59 unit tests, 28 separate cases, nine UI checks, recorded live run; account and user-impact gates separate.",
+        "owner": "Coordinator",
+        "proof_state": "observed"
+      }
+    ],
+    "platform_fit": {
+      "required": true,
+      "constraint": "Meaningful CoinGecko data and Solana usage.",
+      "rationale": "Independent market prices and onchain mint metadata provide different required facts.",
+      "baseline": "Either source alone lacks one of those facts.",
+      "evidence_ref": "evidence/live-report.json"
+    },
+    "delivery_plan_ref": "STRATEGY.md",
+    "premortem": [
+      {
+        "criterion": "Usefulness",
+        "risk": "Narrow tool may duplicate ordinary quote checks or be too thin for the agent track.",
+        "falsifying_test": "Independent developer compares diagnosis accuracy/time on blinded captures against manual API inspection.",
+        "owner": "Coordinator",
+        "status": "open"
+      }
+    ],
+    "administrative_review": {
+      "checked_at": "2026-12-05T00:34:55.115949+00:00",
+      "source_ref": "https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data/",
+      "issues": [
+        {
+          "id": "owner-account",
+          "category": "eligibility",
+          "severity": "high",
+          "status": "open",
+          "owner": "User",
+          "next_action": "Verify existing Superteam account, applicable terms and personal fields."
+        },
+        {
+          "id": "submission-receipt",
+          "category": "submission",
+          "severity": "high",
+          "status": "open",
+          "owner": "Coordinator",
+          "next_action": "Verify public package/video link and obtain organizer receipt after eligibility and approval gates."
+        },
+        {
+          "id": "usefulness-comparison",
+          "category": "evidence",
+          "severity": "high",
+          "status": "open",
+          "owner": "Coordinator",
+          "next_action": "Perform independent developer comparison; do not infer impact from tests."
+        }
+      ]
+    }
+  },
+  "outcome": "draft/unsubmitted",
+  "weights_status": "not_published"
+}

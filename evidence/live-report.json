@@ -1,0 +1,114 @@
+{
+  "tool": "quotefence",
+  "version": "0.1.0",
+  "mode": "captured",
+  "data_label": "captured provider responses (unsigned)",
+  "verdict": "within_policy",
+  "reason_codes": [],
+  "checked_at": 1796430480,
+  "checked_at_iso": "2026-12-05T00:28:00Z",
+  "clock": "local system clock",
+  "request": {
+    "input_mint": "So11111111111111111111111111111111111111112",
+    "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "input_amount": "1000000000",
+    "slippage_bps": 50
+  },
+  "sources": [
+    {
+      "provider": "coingecko",
+      "endpoint": "https://api.coingecko.com/api/v3/simple/price?ids=solana,usd-coin&vs_currencies=usd&include_last_updated_at=true",
+      "method": "GET",
+      "docs": "https://docs.coingecko.com/reference/simple-price",
+      "status": "ok",
+      "error_code": null,
+      "received_at": 1796430478,
+      "received_at_iso": "2026-12-05T00:27:58Z",
+      "receipt_age_seconds": 2,
+      "max_receipt_age_seconds": 180
+    },
+    {
+      "provider": "solana",
+      "endpoint": "https://api.mainnet-beta.solana.com",
+      "method": "POST",
+      "docs": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+      "status": "ok",
+      "error_code": null,
+      "received_at": 1796430478,
+      "received_at_iso": "2026-12-05T00:27:58Z",
+      "receipt_age_seconds": 2,
+      "max_receipt_age_seconds": 60
+    },
+    {
+      "provider": "quote",
+      "endpoint": "https://transaction-v1.raydium.io/compute/swap-base-in?inputMint=So11111111111111111111111111111111111111112&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=1000000000&slippageBps=50&txVersion=V0",
+      "method": "GET",
+      "docs": "https://docs.raydium.io/raydium/traders/trade-api",
+      "status": "ok",
+      "error_code": null,
+      "received_at": 1796430480,
+      "received_at_iso": "2026-12-05T00:28:00Z",
+      "receipt_age_seconds": 0,
+      "max_receipt_age_seconds": 30
+    }
+  ],
+  "market": {
+    "sol_usd": "57.03",
+    "usdc_usd": "0.999511",
+    "sol_last_updated_at": 1796430460,
+    "sol_last_updated_at_iso": "2026-12-05T00:27:40Z",
+    "sol_price_age_seconds": 20,
+    "usdc_last_updated_at": 1796430460,
+    "usdc_last_updated_at_iso": "2026-12-05T00:27:40Z",
+    "usdc_price_age_seconds": 20,
+    "max_price_age_seconds": 180,
+    "expected_output_usdc": "57.057901"
+  },
+  "mints": {
+    "context_slot": 477575034,
+    "commitment": "finalized",
+    "wsol": {
+      "mint": "So11111111111111111111111111111111111111112",
+      "expected_decimals": 9,
+      "decimals": 9,
+      "owner_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "verified": true
+    },
+    "usdc": {
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "expected_decimals": 6,
+      "decimals": 6,
+      "owner_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "verified": true
+    }
+  },
+  "quote": {
+    "input_amount_raw": "1000000000",
+    "input_amount_human": "1 SOL",
+    "output_amount_raw": "56880231",
+    "output_usdc": "56.880231",
+    "threshold_raw": "56595829",
+    "threshold_usdc": "56.595829",
+    "min_threshold_raw_at_50bps": "56595829",
+    "output_deviation_bps": "-31.14",
+    "threshold_deviation_bps": "-80.98",
+    "max_abs_deviation_bps": 100,
+    "route_plan": "ignored (untrusted descriptive data; never executed)"
+  },
+  "review_note": "Quote 56.880231 USDC for 1 SOL vs CoinGecko-derived 57.057901 USDC (SOL 57.03 / USDC 0.999511 USD): output -31.14 bps, threshold 56.595829 USDC -80.98 bps (limit +/-100). Mint decimals 9/6 under Tokenkeg at context slot 477575034. Explicit checks only.",
+  "next_action": {
+    "action": "manual_review",
+    "detail": "Explicit checks passed. A human must still review the proposal; QuoteFence does not build, sign or submit transactions."
+  },
+  "attribution": "Price data provided by CoinGecko (https://www.coingecko.com). Mint accounts from Solana JSON-RPC getMultipleAccounts. Quote from Raydium Trade API compute/swap-base-in.",
+  "limitations": [
+    "received_at is the local receipt time recorded by the capturing tool. It bounds fetch age only; the Raydium quote carries no slot or timestamp, so upstream quote freshness is not proven.",
+    "Bundles are not signed. Copying an old captured response into a fresh wrapper with new received_at values cannot be detected; this is not proof of authenticity.",
+    "The RPC context slot is observed context only, not a timestamp and not proof of chain liveness.",
+    "CoinGecko simple/price is an aggregated reference, not an executable price; the +/-100 bps band is a policy threshold, not a fair-price determination.",
+    "routePlan is treated as untrusted descriptive data: it is ignored, not verified and never executed.",
+    "Only the fixed WSOL->USDC pair, 1 SOL input and 50 bps slippage are supported.",
+    "USDC mint/freeze authorities are expected and not rejected; issuer freeze risk is not assessed."
+  ],
+  "disclaimer": "Read-only policy check. QuoteFence never constructs, signs or submits a transaction. 'within_policy' means only the listed explicit checks passed; it is not a safe-trade judgment, investment advice or a prediction."
+}

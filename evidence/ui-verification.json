@@ -1,0 +1,19 @@
+{
+  "checks": [
+    "synthetic example clearly labeled",
+    "actual captured report loaded",
+    "three provenance sources displayed",
+    "next action rendered as text",
+    "injected fault blocked",
+    "injected data labeled synthetic",
+    "390px mobile viewport has no horizontal overflow",
+    "no JavaScript errors",
+    "no external network requests"
+  ],
+  "passed": 9,
+  "js_errors": [],
+  "network_requests": [],
+  "video": "media/quotefence-demo.mp4",
+  "duration_seconds": 48.6,
+  "video_bytes": 891314
+}
